@@ -21,46 +21,34 @@ footer{color:var(--muted);font-size:.85rem;margin-top:32px}
 <body>
 <main>
 <h1>Radar de Cibersegurança</h1>
-<p class="sub">Edição de quarta-feira, 16 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
+<p class="sub">Edição de quinta-feira, 17 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
 
 <h2>Destaques no Brasil</h2>
-<div class="item"><a href="https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/16/gol-confirma-ataque-hacker-vazamento-dados-clientes">Gol confirma ataque hacker com vazamento de dados de clientes</a>
-<p>Acesso indevido detectado em 10/12 e comunicado aos passageiros em 15/12. Vazaram nome, CPF ou passaporte, telefone, nascimento, e-mail e dados da reserva. A Gol informou a ANPD; já há relatos de golpes com cobrança falsa por WhatsApp e SMS.</p>
-<p class="meta">TV Sim Brasil, 16/12/2026</p></div>
-<div class="item"><a href="https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html">19 extensões maliciosas do Firefox miram clientes corporativos do Banco do Brasil</a>
-<p>Disfarçadas de ferramentas de diagnóstico na loja da Mozilla, roubam senhas, cookies de sessão e códigos de uso único. Ao longo de nove meses viraram um trojan de navegador controlado remotamente.</p>
-<p class="meta">The Hacker News, 15/12/2026</p></div>
+<div class="item"><a href="https://antihype.com.br/c/seguranca/banco-central-incidente-seguranca-dados-pix-dezembro-2026/">Banco Central comunica vazamento de dados de 530 chaves Pix em sistema do MP do Paraná</a>
+<p>Acesso indevido entre 3 e 26 de agosto expôs CPF, nome, chave Pix, instituição, agência e conta. Segundo o BC, não houve exposição de senhas, saldos ou movimentações, e os dados não permitem movimentar recursos.</p>
+<p class="meta">Antihype, 16/12/2026</p></div>
 
 <h2>Vulnerabilidades críticas</h2>
-<div class="item"><span class="tag">Crítica</span><a href="https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/">Falha máxima no SAP NetWeaver explorada para forjar login de administrador</a>
-<p>CVE-2026-120017, bypass de autenticação SAML 2.0 no NetWeaver AS ABAP que permite entrar como qualquer usuário, inclusive SAP* e DDIC. Ataques automatizados desde a segunda semana de dezembro; a correção é a Security Note 3849308, de 10/11.</p>
-<p class="meta">Help Net Security, 16/12/2026</p></div>
-<div class="item"><span class="tag">Crítica</span><a href="https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html">Oracle24Shell: falha de 24 anos no Oracle Database executa comandos sem login</a>
-<p>CVE-2026-127507 (CVSS 9.8), execução remota sem autenticação na configuração padrão. Afeta 19c (19.3 a 19.32), 21c e 23ai; corrigida no patch de dezembro (19.33+, 23.26.4+). Ainda sem ataques conhecidos, mas o detalhamento técnico já é público.</p>
+<div class="item"><span class="tag">Explorada</span><a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">Cisco confirma exploração de falha CVSS 10 na VPN do ASA e do FTD</a>
+<p>CVE-2026-131524 permite execução remota como root sem autenticação quando a VPN SSL ou IKEv2 de acesso remoto está ativa. A correção está nas versões de setembro; trens como o ASA 9.18 e anteriores não têm correção e exigem migração.</p>
 <p class="meta">The Hacker News, 16/12/2026</p></div>
-<div class="item"><span class="tag">Crítica</span><a href="https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html">Worm NemesIIS explora falha de ASP.NET e infecta servidores IIS</a>
-<p>CVE-2026-142748 (CVSS 9.8), execução remota sem autenticação. A Microsoft já corrigiu: aplicar as atualizações de dezembro e procurar web shells. A Etherscan relatou servidores invadidos pela mesma falha.</p>
-<p class="meta">The Hacker News, 15/12/2026</p></div>
-<div class="item"><span class="tag">Crítica</span><a href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html">Possível agente de IA explora falha crítica no Citrix NetScaler</a>
-<p>CVE-2026-141110 (CVSS 9.4), bypass de autenticação no NetScaler SVM, usado para roubar configurações em seis horas. Correção disponível desde a semana passada; restringir o acesso à interface de gestão.</p>
-<p class="meta">The Hacker News, 15/12/2026</p></div>
-<div class="item"><a href="https://strikecyber.com/radar/month/2026-12/">CISA inclui VMware vCenter e ONLYOFFICE no catálogo KEV</a>
-<p>CVE-2026-123903 (Broadcom VMware vCenter Server) e CVE-2026-142119 (ONLYOFFICE Workspace) entraram em 15/12 na lista de falhas exploradas ativamente.</p>
-<p class="meta">Strike Cyber, 15/12/2026</p></div>
+<div class="item"><span class="tag">Explorada</span><a href="https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html">CISA inclui o recorde de 22 falhas exploradas no catálogo KEV</a>
+<p>Entre elas: Cisco ASA/FTD, SAP NetWeaver (CVE-2026-120017), Fortinet FortiWeb (CVE-2026-142383, usada para criar admins falsos), Veeam Service Provider Console (CVE-2026-58072 e 58073) e Windows HTTP.sys (CVE-2026-145705).</p>
+<p class="meta">Security Affairs, 17/12/2026</p></div>
+<div class="item"><a href="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html">Dirty Wrap: falha no kernel Linux dá root a usuário local</a>
+<p>CVE-2026-145930, no kTLS, afeta kernels a partir do 4.20 e já tem exploit público. Há correção nas versões estáveis de 14/12, mas parte das distribuições ainda não publicou pacotes.</p>
+<p class="meta">The Hacker News, 16/12/2026</p></div>
 
 <h2>Notícias internacionais</h2>
-<div class="item"><span class="tag">Fornecedor</span><a href="https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html">Trend Micro confirma vazamento do portal de parceiros após ataque NemesIIS</a>
-<p>Invasores exploraram a falha NemesIIS em um servidor IIS e expuseram nomes, empresas, e-mails, usuários e senhas do portal. A Trend Micro resetou as senhas e diz que produtos e serviços não foram afetados; o risco agora é phishing e reuso de senha.</p>
-<p class="meta">Security Affairs, 15/12/2026</p></div>
-<div class="item"><a href="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html">Ataque à cadeia de suprimentos do Bex expõe segredos em logs públicos do GitHub Actions</a>
-<p>Commits maliciosos na plataforma de deploy de código aberto plantaram código que vaza credenciais pelos logs de CI.</p>
-<p class="meta">The Hacker News, 15/12/2026</p></div>
-<div class="item"><a href="https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html">iOS 27.3 traz de volta falha do iCloud Private Relay que expõe o IP real</a>
-<p>Uma regressão reintroduz a falha de WebTransport que revela o endereço IP verdadeiro do aparelho.</p>
-<p class="meta">The Hacker News, 15/12/2026</p></div>
-<div class="item"><a href="https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html">Assinaturas falhas permitem recuperar 678 chaves privadas Bitcoin Taproot</a>
-<p>Pesquisadores derivaram chaves que guardavam 103 BTC a partir de nonces previsíveis, e dizem não ter usado nem publicado as chaves.</p>
-<p class="meta">The Hacker News, 15/12/2026</p></div>
+<div class="item"><span class="tag">Fornecedor</span><a href="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html">Contas de engenheiros da Redis sequestradas no GitHub em ataque à chave de assinatura de pacotes</a>
+<p>O invasor publicou workflows para extrair segredos em nove repositórios e baixou backups de 26 bancos de clientes. A Redis avisou os afetados e até agora não confirmou pacotes adulterados.</p>
+<p class="meta">The Hacker News, 16/12/2026</p></div>
+<div class="item"><a href="https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html">Ataque com IA teria invadido sistema do Departamento de Justiça dos EUA pela falha NemesIIS</a>
+<p>Invasores exploraram a CVE-2026-142748 no IIS e podem ter acessado telefones e mensagens de servidores. O serviço foi tirado do ar e o roubo de dados não foi confirmado.</p>
+<p class="meta">Security Affairs, 16/12/2026</p></div>
+<div class="item"><a href="https://securityaffairs.com/205689/data-breach/after-athene-and-principal-metlife-joins-the-list-of-insurers-hit-by-cyber-attacks.html">MetLife se junta a Athene e Principal na lista de seguradoras atacadas</a>
+<p>Incidente de novembro expôs dados dos portais de benefícios corporativos nos EUA. A empresa diz não ter visto fraude ou uso indevido até agora.</p>
+<p class="meta">Security Affairs, 16/12/2026</p></div>
 
 <footer>Atualizado todos os dias às 7h (horário de Brasília). Gerado por Claude a partir de fontes públicas; confira cada item na fonte antes de agir.</footer>
 </main>
