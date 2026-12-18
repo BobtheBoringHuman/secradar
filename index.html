@@ -21,34 +21,34 @@ footer{color:var(--muted);font-size:.85rem;margin-top:32px}
 <body>
 <main>
 <h1>Radar de Cibersegurança</h1>
-<p class="sub">Edição de quinta-feira, 17 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
+<p class="sub">Edição de sexta-feira, 18 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
 
 <h2>Destaques no Brasil</h2>
-<div class="item"><a href="https://antihype.com.br/c/seguranca/banco-central-incidente-seguranca-dados-pix-dezembro-2026/">Banco Central comunica vazamento de dados de 530 chaves Pix em sistema do MP do Paraná</a>
-<p>Acesso indevido entre 3 e 26 de agosto expôs CPF, nome, chave Pix, instituição, agência e conta. Segundo o BC, não houve exposição de senhas, saldos ou movimentações, e os dados não permitem movimentar recursos.</p>
-<p class="meta">Antihype, 16/12/2026</p></div>
+<div class="item"><a href="https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/17/golpe-whatsapp-usa-dados-vazados-gol-cobrar-pix">Golpe no WhatsApp usa dados vazados da Gol para cobrar Pix</a>
+<p>Golpistas usam os dados do ataque à Gol para cobrar falsas taxas de embarque de até R$ 320 via Pix, com links para sites falsos. A Gol orienta não pagar nem clicar e confirmar pendências só nos canais oficiais.</p>
+<p class="meta">TV Sim Brasil, 17/12/2026</p></div>
 
 <h2>Vulnerabilidades críticas</h2>
-<div class="item"><span class="tag">Explorada</span><a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html">Cisco confirma exploração de falha CVSS 10 na VPN do ASA e do FTD</a>
-<p>CVE-2026-131524 permite execução remota como root sem autenticação quando a VPN SSL ou IKEv2 de acesso remoto está ativa. A correção está nas versões de setembro; trens como o ASA 9.18 e anteriores não têm correção e exigem migração.</p>
-<p class="meta">The Hacker News, 16/12/2026</p></div>
-<div class="item"><span class="tag">Explorada</span><a href="https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html">CISA inclui o recorde de 22 falhas exploradas no catálogo KEV</a>
-<p>Entre elas: Cisco ASA/FTD, SAP NetWeaver (CVE-2026-120017), Fortinet FortiWeb (CVE-2026-142383, usada para criar admins falsos), Veeam Service Provider Console (CVE-2026-58072 e 58073) e Windows HTTP.sys (CVE-2026-145705).</p>
-<p class="meta">Security Affairs, 17/12/2026</p></div>
-<div class="item"><a href="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html">Dirty Wrap: falha no kernel Linux dá root a usuário local</a>
-<p>CVE-2026-145930, no kTLS, afeta kernels a partir do 4.20 e já tem exploit público. Há correção nas versões estáveis de 14/12, mas parte das distribuições ainda não publicou pacotes.</p>
-<p class="meta">The Hacker News, 16/12/2026</p></div>
+<div class="item"><span class="tag">Explorada</span><a href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">Falha crítica na plataforma de IA da ServiceNow foi explorada antes da correção</a>
+<p>CVE-2026-138442 (CVSS 9.3), escape de sandbox com execução de código sem autenticação. Instâncias em nuvem já foram corrigidas; quem hospeda por conta própria deve aplicar o patch.</p>
+<p class="meta">The Hacker News, 18/12/2026</p></div>
+<div class="item"><span class="tag">Explorada</span><a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html">Falha crítica no Barracuda Email Security Gateway é explorada para obter root e apagar logs</a>
+<p>CVE-2026-151754 (CVSS 9.2), injeção de comando sem autenticação. Patch BNSF-40690 para as versões 9.2 a 9.4; a 9.1 e anteriores precisam ir para a 9.4.0.033. A CISA incluiu a falha no catálogo KEV.</p>
+<p class="meta">The Hacker News, 17/12/2026</p></div>
+<div class="item"><a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">SonicWall alerta para tentativas de exploração de falha crítica no SMA 1000</a>
+<p>CVE-2026-152654 (CVSS 9.8), bypass de autenticação na API de gestão. Correção na versão 12.4.3-04052 ou superior.</p>
+<p class="meta">The Hacker News, 18/12/2026</p></div>
+<div class="item"><a href="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html">Broadcom corrige quatro falhas críticas no VMware que permitem escapar da VM</a>
+<p>13 falhas em ESX, vCenter, Workstation e Fusion, quatro críticas (CVSS 9.3) com execução de código no host. Sem exploração relatada até agora.</p>
+<p class="meta">The Hacker News, 18/12/2026</p></div>
 
 <h2>Notícias internacionais</h2>
-<div class="item"><span class="tag">Fornecedor</span><a href="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html">Contas de engenheiros da Redis sequestradas no GitHub em ataque à chave de assinatura de pacotes</a>
-<p>O invasor publicou workflows para extrair segredos em nove repositórios e baixou backups de 26 bancos de clientes. A Redis avisou os afetados e até agora não confirmou pacotes adulterados.</p>
-<p class="meta">The Hacker News, 16/12/2026</p></div>
-<div class="item"><a href="https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html">Ataque com IA teria invadido sistema do Departamento de Justiça dos EUA pela falha NemesIIS</a>
-<p>Invasores exploraram a CVE-2026-142748 no IIS e podem ter acessado telefones e mensagens de servidores. O serviço foi tirado do ar e o roubo de dados não foi confirmado.</p>
-<p class="meta">Security Affairs, 16/12/2026</p></div>
-<div class="item"><a href="https://securityaffairs.com/205689/data-breach/after-athene-and-principal-metlife-joins-the-list-of-insurers-hit-by-cyber-attacks.html">MetLife se junta a Athene e Principal na lista de seguradoras atacadas</a>
-<p>Incidente de novembro expôs dados dos portais de benefícios corporativos nos EUA. A empresa diz não ter visto fraude ou uso indevido até agora.</p>
-<p class="meta">Security Affairs, 16/12/2026</p></div>
+<div class="item"><span class="tag">Fornecedor</span><a href="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html">Invasão da 1Password começou com entrevista de emprego falsa e levou dados de clientes</a>
+<p>Um token do GitHub roubado de um desenvolvedor permitiu publicar código não revisado e baixar registros de clientes nos EUA: nomes, e-mails, identificadores e parâmetros SRP. A empresa diz que os cofres criptografados não foram levados.</p>
+<p class="meta">The Hacker News, 18/12/2026</p></div>
+<div class="item"><a href="https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html">Ataque cibernético à Orlen isola refinaria e suspende negociação de gás na bolsa de energia polonesa</a>
+<p>A refinaria de Płock foi desconectada dos sistemas de TI e houve falhas de pagamento em postos. A empresa suspeita de origem no Leste.</p>
+<p class="meta">Security Affairs, 17/12/2026</p></div>
 
 <footer>Atualizado todos os dias às 7h (horário de Brasília). Gerado por Claude a partir de fontes públicas; confira cada item na fonte antes de agir.</footer>
 </main>
