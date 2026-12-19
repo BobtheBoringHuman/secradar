@@ -21,34 +21,32 @@ footer{color:var(--muted);font-size:.85rem;margin-top:32px}
 <body>
 <main>
 <h1>Radar de Cibersegurança</h1>
-<p class="sub">Edição de sexta-feira, 18 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
+<p class="sub">Edição de sábado, 19 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
 
 <h2>Destaques no Brasil</h2>
-<div class="item"><a href="https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/17/golpe-whatsapp-usa-dados-vazados-gol-cobrar-pix">Golpe no WhatsApp usa dados vazados da Gol para cobrar Pix</a>
-<p>Golpistas usam os dados do ataque à Gol para cobrar falsas taxas de embarque de até R$ 320 via Pix, com links para sites falsos. A Gol orienta não pagar nem clicar e confirmar pendências só nos canais oficiais.</p>
-<p class="meta">TV Sim Brasil, 17/12/2026</p></div>
+<div class="item"><p>Nenhum incidente novo no Brasil publicado nas últimas 24 horas. Os casos da Gol e das chaves Pix no MP do Paraná seguem nas edições anteriores.</p></div>
 
 <h2>Vulnerabilidades críticas</h2>
-<div class="item"><span class="tag">Explorada</span><a href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">Falha crítica na plataforma de IA da ServiceNow foi explorada antes da correção</a>
-<p>CVE-2026-138442 (CVSS 9.3), escape de sandbox com execução de código sem autenticação. Instâncias em nuvem já foram corrigidas; quem hospeda por conta própria deve aplicar o patch.</p>
+<div class="item"><span class="tag">Explorada</span><a href="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html">Mitel confirma exploração de oito falhas no MiCollab e no MiVoice Business</a>
+<p>Inclui CVE-2026-146868 (CVSS 9.9) e CVE-2026-146888 (9.0); atacantes usam injeção de comando e web shells, e a CISA incluiu as oito no catálogo KEV. Correção: MiCollab 10.3 HF1 ou superior e MiVB SVI R2.1.0.9-6 ou superior.</p>
 <p class="meta">The Hacker News, 18/12/2026</p></div>
-<div class="item"><span class="tag">Explorada</span><a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html">Falha crítica no Barracuda Email Security Gateway é explorada para obter root e apagar logs</a>
-<p>CVE-2026-151754 (CVSS 9.2), injeção de comando sem autenticação. Patch BNSF-40690 para as versões 9.2 a 9.4; a 9.1 e anteriores precisam ir para a 9.4.0.033. A CISA incluiu a falha no catálogo KEV.</p>
-<p class="meta">The Hacker News, 17/12/2026</p></div>
-<div class="item"><a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html">SonicWall alerta para tentativas de exploração de falha crítica no SMA 1000</a>
-<p>CVE-2026-152654 (CVSS 9.8), bypass de autenticação na API de gestão. Correção na versão 12.4.3-04052 ou superior.</p>
+<div class="item"><span class="tag">Explorada</span><a href="https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/">Falha crítica no Ping Identity PingAM é explorada em ataques</a>
+<p>CVE-2026-133146 (CVSS 9.5) dá privilégios elevados em instalações próprias sem hardening com autorregistro exposto no realm principal. A CISA incluiu a falha no KEV junto com a do Drupal JSON:API (CVE-2026-154269).</p>
+<p class="meta">SecurityWeek, 18/12/2026</p></div>
+<div class="item"><a href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html">Falhas críticas no LiteLLM permitem tomar o controle do gateway de IA e roubar chaves de API</a>
+<p>Cinco alertas, o mais grave com CVSS 9.9: quem tem qualquer chave válida vira administrador e lê as chaves dos provedores. Correções nas versões 1.108.33, 1.112.9, 1.113.7 e 1.114.1; não há relato de exploração.</p>
 <p class="meta">The Hacker News, 18/12/2026</p></div>
-<div class="item"><a href="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html">Broadcom corrige quatro falhas críticas no VMware que permitem escapar da VM</a>
-<p>13 falhas em ESX, vCenter, Workstation e Fusion, quatro críticas (CVSS 9.3) com execução de código no host. Sem exploração relatada até agora.</p>
+<div class="item"><a href="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html">Apache Traffic Server corrige 39 falhas, duas com nota máxima</a>
+<p>Duas falhas de request smuggling e bypass de regras de acesso têm CVSS 3.1 de 10.0. Sem exploração relatada.</p>
 <p class="meta">The Hacker News, 18/12/2026</p></div>
 
 <h2>Notícias internacionais</h2>
-<div class="item"><span class="tag">Fornecedor</span><a href="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html">Invasão da 1Password começou com entrevista de emprego falsa e levou dados de clientes</a>
-<p>Um token do GitHub roubado de um desenvolvedor permitiu publicar código não revisado e baixar registros de clientes nos EUA: nomes, e-mails, identificadores e parâmetros SRP. A empresa diz que os cofres criptografados não foram levados.</p>
-<p class="meta">The Hacker News, 18/12/2026</p></div>
-<div class="item"><a href="https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html">Ataque cibernético à Orlen isola refinaria e suspende negociação de gás na bolsa de energia polonesa</a>
-<p>A refinaria de Płock foi desconectada dos sistemas de TI e houve falhas de pagamento em postos. A empresa suspeita de origem no Leste.</p>
-<p class="meta">Security Affairs, 17/12/2026</p></div>
+<div class="item"><span class="tag">Fornecedor</span><a href="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/">Vazamento na Deloitte atinge quase 390 mil pessoas</a>
+<p>Registros da folha de pagamento dos funcionários nos EUA, com nome, nascimento, número de seguridade social e dados de conta. A invasão foi detectada em 21/09; a forma de acesso não foi divulgada.</p>
+<p class="meta">SecurityWeek, 18/12/2026</p></div>
+<div class="item"><span class="tag">Fornecedor</span><a href="https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/">Varredura de segurança interna da Microsoft derrubou o Azure em várias regiões</a>
+<p>A pane de 13 e 14/12 afetou mais de 20 serviços, entre eles Key Vault, Kubernetes, VMs e bancos de dados, depois que a varredura ativou um bug no Host Agent.</p>
+<p class="meta">SecurityWeek, 18/12/2026</p></div>
 
 <footer>Atualizado todos os dias às 7h (horário de Brasília). Gerado por Claude a partir de fontes públicas; confira cada item na fonte antes de agir.</footer>
 </main>
