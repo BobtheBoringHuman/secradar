@@ -21,32 +21,26 @@ footer{color:var(--muted);font-size:.85rem;margin-top:32px}
 <body>
 <main>
 <h1>Radar de Cibersegurança</h1>
-<p class="sub">Edição de sábado, 19 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
+<p class="sub">Edição de domingo, 20 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
 
 <h2>Destaques no Brasil</h2>
-<div class="item"><p>Nenhum incidente novo no Brasil publicado nas últimas 24 horas. Os casos da Gol e das chaves Pix no MP do Paraná seguem nas edições anteriores.</p></div>
+<div class="item"><a href="https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/20/nubank-nega-vazamento-120-milhoes-registros-dark-web">Nubank nega vazamento de 120 milhões de registros anunciado na dark web</a>
+<p>Um perfil anunciou por US$ 3.430 registros supostamente ligados ao Nubank, com CPF, endereço, saldo e histórico de Pix, mas admitiu não saber a origem nem a autenticidade dos dados. O Nubank diz que as alegações são falsas.</p>
+<p class="meta">TV Sim Brasil, 20/12/2026</p></div>
 
 <h2>Vulnerabilidades críticas</h2>
-<div class="item"><span class="tag">Explorada</span><a href="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html">Mitel confirma exploração de oito falhas no MiCollab e no MiVoice Business</a>
-<p>Inclui CVE-2026-146868 (CVSS 9.9) e CVE-2026-146888 (9.0); atacantes usam injeção de comando e web shells, e a CISA incluiu as oito no catálogo KEV. Correção: MiCollab 10.3 HF1 ou superior e MiVB SVI R2.1.0.9-6 ou superior.</p>
-<p class="meta">The Hacker News, 18/12/2026</p></div>
-<div class="item"><span class="tag">Explorada</span><a href="https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/">Falha crítica no Ping Identity PingAM é explorada em ataques</a>
-<p>CVE-2026-133146 (CVSS 9.5) dá privilégios elevados em instalações próprias sem hardening com autorregistro exposto no realm principal. A CISA incluiu a falha no KEV junto com a do Drupal JSON:API (CVE-2026-154269).</p>
-<p class="meta">SecurityWeek, 18/12/2026</p></div>
-<div class="item"><a href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html">Falhas críticas no LiteLLM permitem tomar o controle do gateway de IA e roubar chaves de API</a>
-<p>Cinco alertas, o mais grave com CVSS 9.9: quem tem qualquer chave válida vira administrador e lê as chaves dos provedores. Correções nas versões 1.108.33, 1.112.9, 1.113.7 e 1.114.1; não há relato de exploração.</p>
-<p class="meta">The Hacker News, 18/12/2026</p></div>
-<div class="item"><a href="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html">Apache Traffic Server corrige 39 falhas, duas com nota máxima</a>
-<p>Duas falhas de request smuggling e bypass de regras de acesso têm CVSS 3.1 de 10.0. Sem exploração relatada.</p>
-<p class="meta">The Hacker News, 18/12/2026</p></div>
+<div class="item"><span class="tag">Explorada</span><a href="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/">Duas falhas no plugin de backup da Acronis para cPanel são exploradas em ataques</a>
+<p>CVE-2026-152070 e CVE-2026-152079 (CVSS 8.8) permitem escalar privilégio localmente. Correção na versão 1.9.3.1039 (HF5); a CISA incluiu as duas no catálogo KEV.</p>
+<p class="meta">SecurityWeek, 19/12/2026</p></div>
+<div class="item"><a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html">Google acha nova forma de acionar falha crítica no kernel Linux sem Multipath TCP</a>
+<p>CVE-2026-98432 (CVSS 9.8) pode ser acionada por uma conexão TCP comum, segundo teste de laboratório do Project Zero. A correção existe desde outubro; sem ataques relatados, mas sistemas sem patch seguem expostos.</p>
+<p class="meta">The Hacker News, 19/12/2026</p></div>
 
 <h2>Notícias internacionais</h2>
-<div class="item"><span class="tag">Fornecedor</span><a href="https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/">Vazamento na Deloitte atinge quase 390 mil pessoas</a>
-<p>Registros da folha de pagamento dos funcionários nos EUA, com nome, nascimento, número de seguridade social e dados de conta. A invasão foi detectada em 21/09; a forma de acesso não foi divulgada.</p>
-<p class="meta">SecurityWeek, 18/12/2026</p></div>
-<div class="item"><span class="tag">Fornecedor</span><a href="https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/">Varredura de segurança interna da Microsoft derrubou o Azure em várias regiões</a>
-<p>A pane de 13 e 14/12 afetou mais de 20 serviços, entre eles Key Vault, Kubernetes, VMs e bancos de dados, depois que a varredura ativou um bug no Host Agent.</p>
-<p class="meta">SecurityWeek, 18/12/2026</p></div>
+<div class="item"><p>Nenhum vazamento em fornecedor de segurança ou grande fornecedor de tecnologia publicado nas últimas 24 horas.</p></div>
+<div class="item"><a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/">Russo é condenado nos EUA por ataques a sistemas industriais</a>
+<p>Ele ajudou o grupo Sector16, ligado ao Estado russo, a invadir sistemas de controle industrial e SCADA de infraestrutura de energia nos EUA e na Europa.</p>
+<p class="meta">SecurityWeek, 19/12/2026</p></div>
 
 <footer>Atualizado todos os dias às 7h (horário de Brasília). Gerado por Claude a partir de fontes públicas; confira cada item na fonte antes de agir.</footer>
 </main>
