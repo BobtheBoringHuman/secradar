@@ -21,37 +21,36 @@ footer{color:var(--muted);font-size:.85rem;margin-top:32px}
 <body>
 <main>
 <h1>Radar de Cibersegurança</h1>
-<p class="sub">Edição de terça-feira, 22 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
+<p class="sub">Edição de quarta-feira, 23 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
 
 <h2>Destaques no Brasil</h2>
-<div class="item"><p>Nenhum incidente novo no Brasil publicado nas últimas 24 horas.</p></div>
+<div class="item"><a href="https://www.br230.com.br/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix/">Banco Central comunica exposição de 471 mil chaves Pix de clientes da Neon</a>
+<p>Entre 1º de agosto e 27 de novembro, ficaram expostos nome, CPF, instituição, agência, tipo e número da conta, a chave Pix e estatísticas de fraude de 471.843 chaves.</p>
+<p class="meta">Portal BR230, 22/12/2026</p></div>
 
 <h2>Fornecedores e cadeia de suprimentos</h2>
-<div class="item"><span class="tag">Fornecedor</span><a href="https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html">Ivanti tira do ar o ITSM em nuvem depois que credenciais de clientes foram usadas para entrar no Microsoft 365</a>
-<p>Atacantes acessaram o banco de credenciais de integração que os clientes cadastram na plataforma e fizeram logins indevidos em ambientes Microsoft 365. A Ivanti orienta rotacionar segredos e chaves de API e procurar acessos suspeitos e atividade no Microsoft Graph desde 17/12.</p>
-<p class="meta">The Hacker News, 21/12/2026</p></div>
-<div class="item"><span class="tag">Fornecedor</span><a href="https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html">Microsoft liga o abuso das credenciais da Ivanti à campanha Storm-3429, possivelmente assistida por IA</a>
-<p>Desde 19/12, os atacantes usam service principals da Ivanti no Entra ID para ler caixas de correio pelo Graph e manter acesso. A Microsoft recomenda revisar logins de service principals e credenciais novas em aplicativos.</p>
+<div class="item"><span class="tag">Fornecedor</span><a href="https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/">Falhas críticas no Trellix HX foram exploradas como zero-day</a>
+<p>CVE-2026-13403 (execução remota de comando sem autenticação), CVE-2026-107105 e CVE-2026-107101 (bypass de autenticação) afetam appliances HX expostos à internet. A Trellix corrigiu em 7/12 e atualiza os appliances automaticamente desde 12/12; a ENISA já lista as três como exploradas.</p>
+<p class="meta">SecurityWeek, 23/12/2026</p></div>
+<div class="item"><a href="https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html">W3C é invadido por falha crítica no validador HTML e perde hashes de senha e e-mails internos</a>
+<p>A falha (CVSS 9.8) no Nu HTML Checker deu execução de comandos nos servidores. Foram levados hashes de senha, caixas de e-mail, documentos, código-fonte e credenciais; o W3C resetou todas as senhas. Quem hospeda o validador deve ir para a versão 26.12.22.</p>
 <p class="meta">The Hacker News, 22/12/2026</p></div>
-<div class="item"><span class="tag">Fornecedor</span><a href="https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html">Click (ex-ClickDimensions) tira plataforma do ar após abuso de segredos de aplicativos em 18 tenants</a>
-<p>Os atacantes obtiveram tokens para Dataverse, Azure Resource Manager e Microsoft Graph. Clientes devem remover o segredo do app Click no Entra ID e só cadastrar um novo quando a empresa liberar.</p>
-<p class="meta">The Hacker News, 22/12/2026</p></div>
-<div class="item"><a href="https://therecord.media/eurostar-cyberattack-europe-trains">Eurostar comunica vazamento originado em fornecedor de software</a>
-<p>Podem ter sido expostos nomes, e-mails e dados de viagens de dezembro, e em parte dos casos telefone e nascimento. O fornecedor e o número de afetados não foram divulgados.</p>
-<p class="meta">The Record, 21/12/2026</p></div>
+<div class="item"><a href="https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/">Diretório do Entra ID da Nestlé vaza com 1 milhão de e-mails</a>
+<p>O grupo de extorsão The Cabal publicou a cópia, com nomes, telefones, cargos e locais de funcionários e convidados.</p>
+<p class="meta">SecurityWeek, 22/12/2026</p></div>
 
 <h2>Vulnerabilidades críticas</h2>
-<div class="item"><span class="tag">Explorada</span><a href="https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html">Apple corrige zero-day no iPhone possivelmente explorado em ataques direcionados</a>
-<p>CVE-2026-145459, no MobileBackup, permite executar código por um banco SQLite manipulado. Corrigida no iOS e iPadOS 27.3.1; a Apple diz que pode ter sido usada contra pessoas específicas.</p>
+<div class="item"><a href="https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html">OpenWrt corrige falha de 13 anos que dá root no roteador sem login</a>
+<p>A falha crítica no servidor web uhttpd afeta versões desde 2013 e permite executar comandos como root. Correção na versão 25.12.7.</p>
 <p class="meta">The Hacker News, 22/12/2026</p></div>
-<div class="item"><a href="https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/">Receita britânica confirma vazamento de 8,5 milhões por falha antiga no Oracle WebLogic</a>
-<p>O HMRC foi invadido em 2023 pela CVE-2017-10271, corrigida em 2017 mas nunca aplicada. Foram levados nomes, endereços e registros de contato.</p>
-<p class="meta">SecurityWeek, 21/12/2026</p></div>
 
 <h2>Notícias internacionais</h2>
-<div class="item"><a href="https://therecord.media/quest-cyberattack-data-sec">Quest Diagnostics: vazamento já atinge mais de 2,4 milhões de pessoas</a>
-<p>Atacantes levaram dados pessoais e de plano de saúde do sistema Quanum Lab Services Manager.</p>
-<p class="meta">The Record, 21/12/2026</p></div>
+<div class="item"><a href="https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/">EUA acusam dois suspeitos do ShinyHunters presos na França</a>
+<p>Eles teriam participado das operações do grupo desde 2020, com invasões a mais de 60 empresas, e fundado o BreachForums v2 em 2023.</p>
+<p class="meta">SecurityWeek, 22/12/2026</p></div>
+<div class="item"><a href="https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/">Ataque tira do ar a plataforma de saúde AdvancedMD, usada por 65 mil profissionais nos EUA</a>
+<p>Prontuários, agenda, receitas, telemedicina e cobrança ficaram parados. A empresa diz não acreditar que dados de pacientes foram atingidos.</p>
+<p class="meta">SecurityWeek, 22/12/2026</p></div>
 
 <footer>Atualizado todos os dias às 7h (horário de Brasília). Gerado por Claude a partir de fontes públicas; confira cada item na fonte antes de agir.</footer>
 </main>
