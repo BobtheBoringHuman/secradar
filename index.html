@@ -21,36 +21,40 @@ footer{color:var(--muted);font-size:.85rem;margin-top:32px}
 <body>
 <main>
 <h1>Radar de Cibersegurança</h1>
-<p class="sub">Edição de quarta-feira, 23 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
+<p class="sub">Edição de quinta-feira, 24 de dezembro de 2026. Notícias e vulnerabilidades das últimas 24 horas, com foco no mercado financeiro.</p>
 
 <h2>Destaques no Brasil</h2>
-<div class="item"><a href="https://www.br230.com.br/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix/">Banco Central comunica exposição de 471 mil chaves Pix de clientes da Neon</a>
-<p>Entre 1º de agosto e 27 de novembro, ficaram expostos nome, CPF, instituição, agência, tipo e número da conta, a chave Pix e estatísticas de fraude de 471.843 chaves.</p>
-<p class="meta">Portal BR230, 22/12/2026</p></div>
+<div class="item"><a href="https://www.portoferreirahoje.com.br/noticia/2026/12/23/falha-provocada-por-ataque-hacker-interrompe-radioterapia-e-obriga-hospital-a-reorganizar-atendimentos-em-campinas/">Ransomware no Hospital da Mulher da Unicamp interrompe radioterapia em Campinas</a>
+<p>O ataque de 20/12 atingiu um computador ligado ao equipamento de radioterapia, e as sessões de 21 a 23/12 foram remarcadas. A Unicamp diz que recuperou os dados pelo backup e que não houve vazamento.</p>
+<p class="meta">Porto Ferreira Hoje, 23/12/2026</p></div>
 
 <h2>Fornecedores e cadeia de suprimentos</h2>
-<div class="item"><span class="tag">Fornecedor</span><a href="https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/">Falhas críticas no Trellix HX foram exploradas como zero-day</a>
-<p>CVE-2026-13403 (execução remota de comando sem autenticação), CVE-2026-107105 e CVE-2026-107101 (bypass de autenticação) afetam appliances HX expostos à internet. A Trellix corrigiu em 7/12 e atualiza os appliances automaticamente desde 12/12; a ENISA já lista as três como exploradas.</p>
+<div class="item"><span class="tag">Fornecedor</span><a href="https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html">Invasores do caso Ivanti criaram seus próprios segredos em aplicativos dos clientes no Microsoft 365</a>
+<p>Segundo a Microsoft, só rotacionar as credenciais roubadas da Ivanti pode não cortar o acesso. A orientação é preservar logs do Entra ID desde 17/12 e revisar aplicativos e service principals em busca de segredos ou certificados não autorizados.</p>
+<p class="meta">The Hacker News, 23/12/2026</p></div>
+<div class="item"><span class="tag">Fornecedor</span><a href="https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html">Redis confirma que credenciais roubadas foram usadas para acessar seus sistemas</a>
+<p>A empresa restringiu os acessos que encontrou, mas ainda vê tentativas de uso das credenciais. Não achou novos clientes afetados nem sinal de software publicado adulterado.</p>
+<p class="meta">The Hacker News, 23/12/2026</p></div>
+<div class="item"><span class="tag">Fornecedor</span><a href="https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/">Invasão em fornecedor coloca até 27,57 milhões de registros da seguradora Sompo em risco</a>
+<p>Atacantes ficaram 15 horas no sistema de pesquisas i-entry, da Scala Communications. Podem ter sido expostos nomes, contatos, números de apólice e respostas de pesquisa; os sistemas da Sompo não foram invadidos.</p>
 <p class="meta">SecurityWeek, 23/12/2026</p></div>
-<div class="item"><a href="https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html">W3C é invadido por falha crítica no validador HTML e perde hashes de senha e e-mails internos</a>
-<p>A falha (CVSS 9.8) no Nu HTML Checker deu execução de comandos nos servidores. Foram levados hashes de senha, caixas de e-mail, documentos, código-fonte e credenciais; o W3C resetou todas as senhas. Quem hospeda o validador deve ir para a versão 26.12.22.</p>
-<p class="meta">The Hacker News, 22/12/2026</p></div>
-<div class="item"><a href="https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/">Diretório do Entra ID da Nestlé vaza com 1 milhão de e-mails</a>
-<p>O grupo de extorsão The Cabal publicou a cópia, com nomes, telefones, cargos e locais de funcionários e convidados.</p>
-<p class="meta">SecurityWeek, 22/12/2026</p></div>
+<div class="item"><a href="https://therecord.media/fidelity-uk-investment-platform-data-breach">Fidelity International avisa clientes britânicos de vazamento por plataforma de envio de e-mails</a>
+<p>Foram obtidos nome, e-mail, data de nascimento e CEP. A empresa não identificou a plataforma nem explicou como houve o acesso.</p>
+<p class="meta">The Record, 23/12/2026</p></div>
 
 <h2>Vulnerabilidades críticas</h2>
-<div class="item"><a href="https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html">OpenWrt corrige falha de 13 anos que dá root no roteador sem login</a>
-<p>A falha crítica no servidor web uhttpd afeta versões desde 2013 e permite executar comandos como root. Correção na versão 25.12.7.</p>
-<p class="meta">The Hacker News, 22/12/2026</p></div>
-
-<h2>Notícias internacionais</h2>
-<div class="item"><a href="https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/">EUA acusam dois suspeitos do ShinyHunters presos na França</a>
-<p>Segundo a acusação, as operações do grupo visaram mais de 60 empresas entre 2020 e 2021, e a dupla fundou o BreachForums v2 em 2023.</p>
-<p class="meta">SecurityWeek, 22/12/2026</p></div>
-<div class="item"><a href="https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/">Ataque tira do ar a plataforma de saúde AdvancedMD, usada por 65 mil profissionais nos EUA</a>
-<p>Prontuários, agenda, receitas, telemedicina e cobrança ficaram parados. A empresa diz não acreditar que dados de pacientes foram atingidos.</p>
-<p class="meta">SecurityWeek, 22/12/2026</p></div>
+<div class="item"><span class="tag">Explorada</span><a href="https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html">CISA inclui no KEV falhas exploradas no Quantum CatDV e no Movable Type</a>
+<p>Atacantes criam contas de administrador e gravam arquivos pelo recurso de relatórios do CatDV. Correções: CatDV Server 10.8.1 e versões novas do Movable Type.</p>
+<p class="meta">The Hacker News, 24/12/2026</p></div>
+<div class="item"><a href="https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html">Falha crítica no MongoDB Ops Manager permite redefinir a senha do administrador sem login</a>
+<p>CVE-2026-155101 (CVSS 9.8) afeta instalações com autorregistro ativo, o padrão. Ainda não há versão corrigida divulgada; a mitigação é ativar mms.user.invitationOnly e revisar os eventos de troca de senha.</p>
+<p class="meta">The Hacker News, 23/12/2026</p></div>
+<div class="item"><a href="https://thehackernews.com/2026/12/grafana-patches-critical-sql.html">Grafana corrige falha crítica que pode dar execução de código a usuários Viewer</a>
+<p>CVE-2026-142621 (CVSS 9.2), condição de corrida no SQL Expressions. Há correção para seis linhas de versão; as 12.1 a 12.3 estão fora de suporte.</p>
+<p class="meta">The Hacker News, 23/12/2026</p></div>
+<div class="item"><a href="https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html">Microsoft alerta para falha sem patch no SMB que anula a assinatura no Windows 11 e no Server</a>
+<p>CVE-2026-126983 (CVSS 7.4) afeta Windows 11 23H2 a 26H2 e Server 2022 e 2025. Sem correção ainda: exigir criptografia SMB ou tirar o AES-GMAC da ordem de assinatura. Não há exploração conhecida.</p>
+<p class="meta">The Hacker News, 24/12/2026</p></div>
 
 <footer>Atualizado todos os dias às 7h (horário de Brasília). Gerado por Claude a partir de fontes públicas; confira cada item na fonte antes de agir.</footer>
 </main>
